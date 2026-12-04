@@ -17,16 +17,6 @@
     "logic"
   ],
   "prefer-stable": true,
-  "repositories": [
-    {
-      "type": "vcs",
-      "url": "https://github.com/msstc4symfony/logic-bundle"
-    },
-    {
-      "type": "vcs",
-      "url": "https://github.com/msstc4symfony/tracing-bundle"
-    }
-  ],
   "autoload": {
     "psr-4": {
       "Msstc4Symfony\\TracingBridgeLogic\\": "src/"
